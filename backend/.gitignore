@@ -1,0 +1,9 @@
+target/
+*.jar
+*.class
+.env
+application.properties
+*.log
+.idea/
+*.iml
+HELP.md

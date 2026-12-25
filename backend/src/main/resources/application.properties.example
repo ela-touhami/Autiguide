@@ -1,0 +1,22 @@
+# Copier ce fichier en application.properties et renseigner vos propres valeurs.
+# Ne jamais commiter application.properties (voir .gitignore).
+
+spring.datasource.url=jdbc:mysql://localhost:3306/autiguide_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+spring.datasource.username=VOTRE_UTILISATEUR_MYSQL
+spring.datasource.password=VOTRE_MOT_DE_PASSE_MYSQL
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+server.port=8082
+spring.autoconfigure.exclude=org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration,org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration
+
+# Encodage UTF-8 pour eviter les erreurs de proxy Vite
+server.servlet.encoding.charset=UTF-8
+server.servlet.encoding.enabled=true
+server.servlet.encoding.force=true
+
+gemini.api.key=VOTRE_CLE_GEMINI
+gemini.api.url=https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent
